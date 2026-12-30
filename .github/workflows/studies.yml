@@ -1,0 +1,119 @@
+name: Publish reviewed studies
+on:
+  workflow_dispatch:
+    inputs:
+      number:
+        description: Reviewed study pull request number
+        required: true
+        type: string
+      reviewed:
+        description: Full reviewed head commit SHA
+        required: true
+        type: string
+permissions:
+  contents: write
+  pull-requests: read
+concurrency:
+  group: workshop-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.repository == 'LAWofEPOCH/animation-workshop' && github.ref == 'refs/heads/main' && github.actor == 'LAWofEPOCH' && github.triggering_actor == 'LAWofEPOCH'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check public additions without running submitted code, then merge
+        shell: python
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ inputs.number }}
+          REVIEWED: ${{ inputs.reviewed }}
+        run: |
+          import base64, json, os, re, urllib.request, posixpath
+          from urllib.parse import unquote
+
+          repo = 'LAWofEPOCH/animation-workshop'
+          owner = 222881775
+          def check(test, reason):
+              if not test:
+                  raise SystemExit(reason)
+
+          def api(path, payload=None):
+              req = urllib.request.Request('https://api.github.com/repos/' + repo + path,
+                  data=None if payload is None else json.dumps(payload).encode(),
+                  method='GET' if payload is None else 'PUT',
+                  headers={'Authorization':'Bearer ' + os.environ['GH_TOKEN'],
+                           'Accept':'application/vnd.github+json','Content-Type':'application/json'})
+              with urllib.request.urlopen(req, timeout=25) as response:
+                  return json.load(response)
+
+          def tree(ref):
+              result = api('/git/trees/' + ref + '?recursive=1')
+              check(not result['truncated'], 'Incomplete tree')
+              return {x['path']:(x['mode'],x['sha']) for x in result['tree'] if x['type']!='tree'}
+
+          def read(entry):
+              check(entry[0]=='100644', 'Expected a regular text file')
+              blob = api('/git/blobs/' + entry[1])
+              check(blob['size']<=250000 and blob['encoding']=='base64','Check file size and encoding')
+              return base64.b64decode(blob['content']).decode('utf8')
+
+          def index(old, new, additions):
+              # Each existing section may grow only at its end.
+              lines = new.splitlines(keepends=True)
+              at = 0
+              pending = set(additions)
+              for before in old.splitlines(keepends=True):
+                  check(at < len(lines) and lines[at]==before, 'Existing index changed')
+                  at += 1
+                  prev = re.fullmatch(r'(\d+)\. \[[^\]\n]+\]\((bear|bridge|shore|clearing)/[a-z0-9-]+\.md\)\n', before)
+                  if not prev:
+                      continue
+                  n = int(prev[1])
+                  while at<len(lines):
+                      nxt = re.fullmatch(r'(\d+)\. \[([^\[\]\n<>]+)\]\(([a-z]+/[a-z0-9-]+\.md)\)\n',lines[at])
+                      if not nxt or nxt[3] not in pending:
+                          break
+                      n += 1
+                      check(int(nxt[1])==n and nxt[3].split('/')[0]==prev[2] and nxt[2]==additions[nxt[3]],'Wrong index position or title')
+                      pending.remove(nxt[3])
+                      at += 1
+              check(at==len(lines) and not pending,'Unmatched index entries')
+
+          def run():
+              num = os.environ['NUMBER']
+              sha = os.environ['REVIEWED']
+              check(re.fullmatch('[1-9][0-9]*', num) and re.fullmatch('[a-f0-9]{40}',sha),'Invalid PR or commit')
+              url='/pulls/'+num
+              pr=api(url)
+              check(pr['state']=='open' and not pr['draft'] and pr['user']['id']==owner and
+                    pr['base']['ref']=='main' and pr['head']['repo']['full_name']==repo and
+                    pr['head']['ref'].startswith('study/') and pr['head']['sha']==sha, 'Not an eligible reviewed study')
+              main=pr['base']['sha']
+              common=api('/compare/'+main+'...'+sha+'?per_page=1')['merge_base_commit']['sha']
+              base=tree(common)
+              head=tree(sha)
+              current=base if main==common else tree(main)
+              check(all(head.get(p)==entry for p,entry in base.items() if p!='README.md'),'Existing files must stay unchanged')
+              check(current['README.md']==base['README.md'],'Refresh the study branch and review again')
+              added=set(head)-set(base)
+              check(added and not added.intersection(current),'New paths only')
+              titles={}
+              for p in added:
+                  check(re.fullmatch('(bear|bridge|shore|clearing)/[a-z0-9][a-z0-9-]*[.]md',p),'Study path required')
+                  text=read(head[p])
+                  check(text.startswith('# ') and '\x00' not in text, 'Expected Markdown with a title')
+                  check(not re.search(r'(?i)(?:\b[A-Z]:[\\/](?!/)|file:/{2}|/Users/|/home/|github_pat_|gh[pousr]_[A-Za-z0-9]{20}|-----BEGIN .*PRIVATE KEY|[^\s@]+@[^\s@]+\.\w+)',text),'Possible private data')
+                  for target in re.findall(r'\]\(([^)\n]*)\)',text):
+                      target=unquote(target.strip('<>').split('#')[0])
+                      if target and not target.startswith('https://'):
+                          link=posixpath.normpath(posixpath.join(posixpath.dirname(p),target))
+                          check(link in current or link in added,'Missing local link')
+                  titles[p]=text.splitlines()[0][2:].strip()
+              index(read(base['README.md']),read(head['README.md']),titles)
+              check(api('/branches/main')['commit']['sha']==main,'Main changed during check')
+              result=api(url+'/merge',{'sha':sha,'merge_method':'squash','commit_title':'Publish reviewed animation studies (#'+num+')','commit_message':'Add '+str(len(added))+' indexed workshop notes.'})
+              check(result.get('merged'),'Merge refused')
+              print('Merged reviewed studies:',len(added),result['sha'])
+
+          run()
