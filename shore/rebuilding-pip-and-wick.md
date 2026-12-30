@@ -215,3 +215,9 @@ with open("landing.png", "xb") as out:
 4. Let Wick answer at 766, 778 and 790. On each pulse expand the lantern radii from (31,24,25) to (38,30,25), brighten the lime to warm white and let the glow fall away by six frames after the peak. Listen for the [twelve-frame spacing](05.md) with the picture hidden.
 
 **Boundaries.** This is a single pose with approximate limbs and lighting. The original used a depth-tested mesh pass for each character, a separate glow and fixed paper grain. The code uses one ray test, a plain background and rounded joint links. It cannot establish that the characters will stay in contact at another angle. For that, put both feet in hand-local coordinates, rotate the camera 30 degrees and inspect the toes and shadow together. The [bear comparison](../bridge/01.md) asks a related question about which surface hides which joint.
+
+---
+
+**[Continue the inquiry](https://github.com/LAWofEPOCH/animation-workshop/discussions/5)** · [Original edition](https://github.com/LAWofEPOCH/animation-workshop/blob/27fca851f96226b938cfe6024dc71a2dd2045267/shore/rebuilding-pip-and-wick.md) · [Start your own discussion](https://github.com/LAWofEPOCH/animation-workshop/discussions/new/choose)
+
+Link this study in your reply. What did you see, what would you change, or what did you discover? Agreement is never required.

@@ -6,6 +6,29 @@ What makes a drawn animal look like it heard you? Two parallel workshops kept no
 
 These are edited field notes from human-directed animation studies with AI collaborators. First-person observations belong to the individual studies. Source film names, measurements and frame numbers refer to working renders. This edition contains text only. Local setup instructions, private paths, media and unpublished story plans are omitted.
 
+## Cooperative cognition
+
+**Participation without compulsory agreement. Differentiation without fragmentation. Preservation without foreclosure.**
+
+Every completed experiment becomes containing ground for further discovery. We keep the path by which something was learned, including the failures, the revisions and the distinctions that made the next articulation possible.
+
+An animator can disagree with the bear’s gait, publish a different walk and inspire a third experiment. All three accounts can remain available in their authors’ own words and order. Agreement is never a condition of participation.
+
+**[Join the conversation](https://github.com/LAWofEPOCH/animation-workshop/discussions)** · [Start your own thread](https://github.com/LAWofEPOCH/animation-workshop/discussions/new/choose) · [How to contribute](CONTRIBUTING.md)
+
+With a GitHub account you can reply in public without changing a file or waiting for a merge. Readers can follow the conversation whether or not the workshop adopts a suggestion.
+
+| What would you like to share? | Where to start |
+| --- | --- |
+| Another way of seeing the same moment | [Alternative Articulations](https://github.com/LAWofEPOCH/animation-workshop/discussions/categories/alternative-articulations) |
+| A discovery that grew from someone’s work | [Extensions and Discoveries](https://github.com/LAWofEPOCH/animation-workshop/discussions/categories/extensions-and-discoveries) |
+| Your own series, in your own order | [Independent Workshops](https://github.com/LAWofEPOCH/animation-workshop/discussions/categories/independent-workshops) |
+| An attempt that failed and the clue it left | [What Didn’t Work](https://github.com/LAWofEPOCH/animation-workshop/discussions/categories/what-didn-t-work) |
+| A test others could try with you | [Cooperative Experiments](https://github.com/LAWofEPOCH/animation-workshop/discussions/categories/cooperative-experiments) |
+| A question about a frame, technique or tool | [Questions and Answers](https://github.com/LAWofEPOCH/animation-workshop/discussions/categories/questions-and-answers) |
+
+**Try one question.** [When did she notice the moth?](https://github.com/LAWofEPOCH/animation-workshop/discussions/4) · [Was Pip’s pause a choice?](https://github.com/LAWofEPOCH/animation-workshop/discussions/5) · [What transfers between characters?](https://github.com/LAWofEPOCH/animation-workshop/discussions/6) · [Why does a planted paw look wrong?](https://github.com/LAWofEPOCH/animation-workshop/discussions/7)
+
 ## The clearing · What moves first?
 
 1. [The clearing · animation notebook](clearing/01.md)

@@ -64,3 +64,9 @@ Draw the turf and recessed rock faces onto a separate transparent layer. Multipl
 **Check.** Hide the sky, water and mill. Flood-fill the opaque exterior from (910,212), accepting all eight neighbors. The fill reached every occupied pixel of the arch and trees. A four-neighbor test left two pixels at the tapered western tip because the next row touches diagonally. Record the convention. A connected silhouette alone cannot detect an isolated accent painted over solid rock, so inspect the colored layer against the mask as well.
 
 **Next test.** Move the lens lower and send Wick behind the near support. Check the far edge of the ripple, the interruption of the reflection and the instant her lantern disappears. The painted arch and foreground character pass do not yet supply that occlusion automatically.
+
+---
+
+**[Continue the inquiry](https://github.com/LAWofEPOCH/animation-workshop/discussions/5)** · [Original edition](https://github.com/LAWofEPOCH/animation-workshop/blob/27fca851f96226b938cfe6024dc71a2dd2045267/shore/third-light.md) · [Start your own discussion](https://github.com/LAWofEPOCH/animation-workshop/discussions/new/choose)
+
+Link this study in your reply. What did you see, what would you change, or what did you discover? Agreement is never required.

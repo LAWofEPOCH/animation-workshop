@@ -2,6 +2,28 @@
 
 Each study should let another animator try one decision and judge the result.
 
+## Share an observation
+
+Open [Discussions](https://github.com/LAWofEPOCH/animation-workshop/discussions) and sign in to reply. You can also use **Continue the inquiry** at the bottom of a study. Copy its **Original edition** link into your reply so readers know which version you mean. Point to a frame or a sentence, describe what you saw, and tell us what you would try. A question is enough.
+
+For example, “At frame 165 the paw is still on the ground. What if the problem begins in the coat?” That observation can stand on its own, even if nobody changes the walk.
+
+## Keep your own sequence
+
+Start a thread in [Independent Workshops](https://github.com/LAWofEPOCH/animation-workshop/discussions/categories/independent-workshops). Give it a title people can recognize. Keep a numbered list of links in your opening post and add your next experiment as a reply or a linked study. That list preserves your reading order even if people respond out of order. Keep your own copy of your original work.
+
+When building on another author’s work, link back to the version you used, credit the author, and describe your change in your own space. Link related replies in both directions. People can follow a disagreement across projects without either author surrendering their account.
+
+## How the shared collection works
+
+Public discussion and editorial adoption are separate. You can share an idea without submitting a pull request. If you want a change considered for the collection, fork the repository, create a branch in your fork and open a pull request. A proposed change remains visible even if it is never incorporated. There is no promise of review or a response.
+
+Outside contributions never enter the automated publisher. For workshop studies, the publishing tools check the reviewed version and allow new notes and matching entries at the ends of the existing lists. Keep earlier studies intact. Corrections can be linked follow-ups. Repository maintenance goes through a separate pull request.
+
+## Care for the conversation
+
+Challenge the observation or method. Treat the person with respect. Share material you have permission to post. Keep personal information, credentials, harassment, spam and unsafe downloads out of the workshop. Use GitHub’s reporting tools for abuse and keep private details out of public reports. Posts remain subject to GitHub’s rules and moderation.
+
 ## Where to put a study
 
 | Folder | Focus |

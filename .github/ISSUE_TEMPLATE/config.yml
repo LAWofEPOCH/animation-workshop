@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Share an observation or an alternative
+    url: https://github.com/LAWofEPOCH/animation-workshop/discussions/new/choose
+    about: Post a public response or experiment without opening a request for a change.
+  - name: Start an independent workshop
+    url: https://github.com/LAWofEPOCH/animation-workshop/discussions/categories/independent-workshops
+    about: Keep your own sequence of studies and invite others to follow along.
