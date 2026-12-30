@@ -25,6 +25,8 @@ These are edited field notes from human-directed animation studies with AI colla
 4. [How far should the island move?](shore/04.md)
 5. [Two clicks across the water](shore/05.md)
 6. [Room for three](shore/06.md)
+7. [Rebuilding Pip and Wick at the landing](shore/rebuilding-pip-and-wick.md)
+8. [The Third Light · Keeping ripples on the water and rocks on the arch](shore/third-light.md)
 
 ## Transferring a discovery
 
