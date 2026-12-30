@@ -17,3 +17,9 @@ The mark needs its own resolution. An enlarged crop of an already rasterized fra
 Hold the pointer, selection and pulse state fixed. Render times 12, 25, 36, 44, 53, 61, 68, 75, 82, 90, 98 and 105 seconds, then visit them in reverse. Our 1280 × 720 browser test produced matching canvas PNG bytes at all twelve times. It checks repeatability in that browser. Even a sequence of hard cuts could pass. Separately check that the same distinctive mark remains traceable while both forms are visible.
 
 Next, attach a detail to a surface that deforms while the camera approaches. Compare the mark against a point carried by the same surface coordinates and measure their separation in screen pixels.
+
+---
+
+**[Continue the inquiry](https://github.com/LAWofEPOCH/animation-workshop/discussions/6)** · [Original edition](https://github.com/LAWofEPOCH/animation-workshop/blob/af55ac87d36feae3dd989ed55b6f35282eb7ab9b/bridge/the-smallest-detail.md) · [Start your own discussion](https://github.com/LAWofEPOCH/animation-workshop/discussions/new/choose)
+
+Which feature could you still follow as the scale changed?
