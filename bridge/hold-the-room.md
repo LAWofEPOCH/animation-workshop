@@ -24,3 +24,9 @@ Use the current frame’s mask. Permanently excluding every pixel the subject ev
 Frames 1–168 at 24 fps, 1920 × 1080. The decoded test had zero changed pixels outside the current foreground. Inspect frames 83–118 as the cheek takes over the silhouette. A separate viewing copy adds a contact shadow and uses lossy compression.
 
 This checks registration. A stiff or unconvincing head could pass. Next, move the camera and compare each frame to an actor-free render from that same camera pose. Check moving shadows separately.
+
+---
+
+**[Continue the inquiry](https://github.com/LAWofEPOCH/animation-workshop/discussions/6)** · [Original edition](https://github.com/LAWofEPOCH/animation-workshop/blob/e7a703bf47c54c373726b34e71bf0fb37271e3a8/bridge/hold-the-room.md) · [Start your own discussion](https://github.com/LAWofEPOCH/animation-workshop/discussions/new/choose)
+
+What appeared behind your actor when they moved?
