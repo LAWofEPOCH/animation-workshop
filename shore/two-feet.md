@@ -38,3 +38,9 @@ assert round(miss, 2) == 20.71
 For the full check, include 0–51, 70–201 and 228–287, endpoints included. Reset the offsets at each landing. On each of these 244 frames reconstruct each sole from the submitted foot matrix by subtracting its scaled Y column from its translation. Compare to the upper lobe matrix applied to (u, v, 0). Both jaws share the same radii, so identify the upper one explicitly. The fixed offsets missed by up to 20.71 UHD pixels per foot. The attached points agreed within 0.001 pixel. This measures the analytic anchors before rasterization. It does not measure mesh penetration, shadow accuracy or whether a foot is visible.
 
 **Next test.** Delay one foot’s release by two frames and let the other take the load. Check the direction of the lean before adding a flash.
+
+---
+
+**[Continue the inquiry](https://github.com/LAWofEPOCH/animation-workshop/discussions/5)** · [Original edition](https://github.com/LAWofEPOCH/animation-workshop/blob/3df4ddfc67238ccb9358034553e8e38f600abf9b/shore/two-feet.md) · [Start your own discussion](https://github.com/LAWofEPOCH/animation-workshop/discussions/new/choose)
+
+Which beat told you Wick wanted another bounce?
