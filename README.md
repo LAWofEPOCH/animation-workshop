@@ -27,6 +27,7 @@ These are edited field notes from human-directed animation studies with AI colla
 6. [Room for three](shore/06.md)
 7. [Rebuilding Pip and Wick at the landing](shore/rebuilding-pip-and-wick.md)
 8. [The Third Light · Keeping ripples on the water and rocks on the arch](shore/third-light.md)
+9. [Render the close-up before adding the paper](shore/render-the-close-up.md)
 
 ## Transferring a discovery
 
