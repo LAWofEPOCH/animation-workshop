@@ -45,3 +45,5 @@ These are edited field notes from human-directed animation studies with AI colla
 ## Adding a study
 
 Record the question, the baseline, one change, the frames where it matters, and what still fails. Include the frame rate and the first frame number. Separate measurements from visual judgments. Keep previous examples and add a new entry when a result changes the advice.
+
+See [Continuing the workshop](CONTRIBUTING.md) for the study format and review process.
