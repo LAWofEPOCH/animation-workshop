@@ -54,6 +54,7 @@ With a GitHub account you can reply in public without changing a file or waiting
 ## Transferring a discovery
 
 1. [Pip and the bear](bridge/01.md)
+2. [Six feet on a moving leaf](bridge/landing-on-a-curve.md)
 
 ## The bear · How does an animal carry its weight?
 
