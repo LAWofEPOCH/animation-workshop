@@ -46,3 +46,9 @@ The uncorrected wrist carried the supporting point 46.067 units away from the in
 In a second render, move the start of the downward glance from 87 to 107 and its arrival from 92 to 112. Delay the horizontal eye turn by the same 20 frames. Leave the mouth and wrist cues alone. At 98 the first Pip looks toward the loose foot while the second still looks up. By 112 their eyes have nearly converged. The early look gives the viewer a chance to see the problem before the correction. In the late take the frown still gives a clue.
 
 **Next test.** Delay the frown as well and screen both versions without sound. At what point does the catch begin to look accidental?
+
+---
+
+**[Continue the inquiry](https://github.com/LAWofEPOCH/animation-workshop/discussions/5)** · [Original edition](https://github.com/LAWofEPOCH/animation-workshop/blob/ad3c39a38283262354fbe52f0deeaaf1c0af118d/shore/steady.md) · [Start your own discussion](https://github.com/LAWofEPOCH/animation-workshop/discussions/new/choose)
+
+Which gesture made you think Pip saw the slip?
