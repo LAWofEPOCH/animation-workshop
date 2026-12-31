@@ -36,3 +36,9 @@ For the moving camera, compare normalized clip coordinates from Monument’s cen
 Use clicks on 46, 92, 213, 269, 304 and 339. Use flashes on 139, 184, 230, 269, 304 and 339. On a solo cue turn one hand through 46% of a quarter-turn over seven frames, settle to 39%, then return to zero by frame 29 relative to the cue. On a shared cue advance each by one third of a quarter-turn and hold. The boat reveal is keyed after the last pair. The four solo attempts let the viewer identify the separate causes. The slightly mistimed exchange on 213 and 230 gives them a chance to guess the rule before the pair do.
 
 **Next test.** Keep the repeated failures and remove the sound. Ask a viewer to predict the next successful movement before frame 269. If they only notice the relationship after the boat appears, try a longer pause between the mismatched cues.
+
+---
+
+**[Continue the inquiry](https://github.com/LAWofEPOCH/animation-workshop/discussions/6)** · [Original edition](https://github.com/LAWofEPOCH/animation-workshop/blob/7fa369ac9d25683d0f55add4d05e868fca768adf/bridge/tide-clock.md) · [Start your own discussion](https://github.com/LAWofEPOCH/animation-workshop/discussions/new/choose)
+
+When did you first expect the hands to hold?
