@@ -25,3 +25,9 @@ The actual model used an arched, tapered leaf with a rippled edge. The toes had 
 The residual tracks the difference between the smooth surface and its triangulation, plus the small rotation of the support during projection. The remaining gap to study is sideways slip. A toe can stay exactly one radius above a leaf and still skate along it. This version also lets the lower legs vary in length.
 
 Next, store the leaf coordinates at touchdown. Track a dot painted there, then compare it with each toe as the body turns. Solve the knee with fixed segment lengths and check the silhouette again.
+
+---
+
+**[Continue the inquiry](https://github.com/LAWofEPOCH/animation-workshop/discussions/6)** · [Original edition](https://github.com/LAWofEPOCH/animation-workshop/blob/6ed65e869b60730e0ab8155c9b9499b26ecab13f/bridge/landing-on-a-curve.md) · [Start your own discussion](https://github.com/LAWofEPOCH/animation-workshop/discussions/new/choose)
+
+How would you keep a foot in place when its support bends?
