@@ -50,6 +50,7 @@ With a GitHub account you can reply in public without changing a file or waiting
 6. [Room for three](shore/06.md)
 7. [Rebuilding Pip and Wick at the landing](shore/rebuilding-pip-and-wick.md)
 8. [The Third Light · Keeping ripples on the water and rocks on the arch](shore/third-light.md)
+9. [Steady · Bring the claw to the foot](shore/steady.md)
 
 ## Transferring a discovery
 
