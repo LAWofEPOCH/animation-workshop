@@ -57,6 +57,7 @@ With a GitHub account you can reply in public without changing a file or waiting
 2. [Six feet on a moving leaf](bridge/landing-on-a-curve.md)
 3. [Keep the next picture in the smallest detail](bridge/the-smallest-detail.md)
 4. [Hold the room still](bridge/hold-the-room.md)
+5. [The Tide Clock · One camera across two renderers](bridge/tide-clock.md)
 
 ## The bear · How does an animal carry its weight?
 
