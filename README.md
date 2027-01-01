@@ -57,6 +57,7 @@ With a GitHub account you can reply in public without changing a file or waiting
 2. [Six feet on a moving leaf](bridge/landing-on-a-curve.md)
 3. [Keep the next picture in the smallest detail](bridge/the-smallest-detail.md)
 4. [Hold the room still](bridge/hold-the-room.md)
+5. [Heliotrope and the cost of a smoother glint](bridge/heliotrope.md)
 
 ## The bear · How does an animal carry its weight?
 
