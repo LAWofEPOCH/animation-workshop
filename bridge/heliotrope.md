@@ -31,3 +31,7 @@ In the original shot the gold circle and bead remain distinct in adjacent overhe
 Spatial sampling alone barely moved the first number. Spreading the same four samples over time lowered both. A blurred picture can win the first test by erasing the very line we wanted to see. Real motion contributes to that number too. These values describe one crop and will change with the model and light.
 
 Next try a 0.28 frame shutter and keep the four positions. Play at speed, then step through frames 296 to 303. Reject a setting if a single bright pin splits into several dots or its circle disappears as it crosses the reflection.
+
+---
+
+**[Continue the inquiry](https://github.com/LAWofEPOCH/animation-workshop/discussions/6)** · [Original edition](https://github.com/LAWofEPOCH/animation-workshop/blob/6766decd9ff49e0e50d1fbaed723108fa12c8a59/bridge/heliotrope.md) · [Start your own discussion](https://github.com/LAWofEPOCH/animation-workshop/discussions/new/choose)
