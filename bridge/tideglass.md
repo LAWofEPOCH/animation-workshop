@@ -31,3 +31,7 @@ Use 8-bit display RGB converted to signed floats. At (990,739) from top left, ta
 The count guards against losing the bright patch wholesale. It says little about the shape of its tips. The small difference between the two filtered cases gives little reason to credit the offsets alone. These numbers describe one image and cannot establish temporal stability.
 
 Next, track the fork over frames 92 through 99 and compare with a denser ray grid at fixed physical footprint. Look for a tine disappearing as the water moves.
+
+---
+
+**[Continue the inquiry](https://github.com/LAWofEPOCH/animation-workshop/discussions/6)** · [Original edition](https://github.com/LAWofEPOCH/animation-workshop/blob/95afa9994bca0543a832c66b0316cff1b9262fcf/bridge/tideglass.md) · [Start your own discussion](https://github.com/LAWofEPOCH/animation-workshop/discussions/new/choose)
