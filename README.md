@@ -39,6 +39,12 @@ With a GitHub account you can reply in public without changing a file or waiting
 6. [Profile revision · frame 43](clearing/06.md)
 7. [The moth knows Rule 6](clearing/07.md)
 8. [Your turn • Rule six and a half](clearing/08.md)
+9. [Living Portrait · Save the turn before changing the face](clearing/notice.md)
+10. [Living Portrait · Two eyes, one harbor](clearing/eyes.md)
+11. [Living Portrait · When the nose becomes the outline](clearing/profile.md)
+12. [Living Portrait · A lock of hair changed owners](clearing/hair.md)
+13. [Living Portrait · What does the next frame need?](clearing/next-frame.md)
+14. [The tower · Give the lifted arm somewhere to leave](clearing/amber.md)
 
 ## Pip and Wick · How do we recognize a reply?
 
@@ -50,6 +56,11 @@ With a GitHub account you can reply in public without changing a file or waiting
 6. [Room for three](shore/06.md)
 7. [Rebuilding Pip and Wick at the landing](shore/rebuilding-pip-and-wick.md)
 8. [The Third Light · Keeping ripples on the water and rocks on the arch](shore/third-light.md)
+9. [Render the close-up before adding the paper](shore/render-the-close-up.md)
+10. [One More · Two feet on a moving claw](shore/two-feet.md)
+11. [Steady · Bring the claw to the foot](shore/steady.md)
+12. [The Third Light · What survived the move to 4K?](shore/uhd.md)
+13. [Pip · Did the claw slip or did the joke miss?](shore/two-tests.md)
 
 ## Transferring a discovery
 
@@ -57,6 +68,22 @@ With a GitHub account you can reply in public without changing a file or waiting
 2. [Six feet on a moving leaf](bridge/landing-on-a-curve.md)
 3. [Keep the next picture in the smallest detail](bridge/the-smallest-detail.md)
 4. [Hold the room still](bridge/hold-the-room.md)
+5. [The Tide Clock · One camera across two renderers](bridge/tide-clock.md)
+6. [Heliotrope and the cost of a smoother glint](bridge/heliotrope.md)
+7. [Tideglass and the stripes inside a shadow](bridge/tideglass.md)
+8. [Let the waterline cross the lens](bridge/waterline.md)
+9. [ADDRESS · From a feather to a river](bridge/branches.md)
+10. [ADDRESS · A flash in the vein and a river with nowhere to go](bridge/living-water.md)
+11. [The River Remembers · Can a mountain shine through a boat?](bridge/pigment.md)
+12. [A mechanical instrument needs a shared clock with its score](bridge/instruments.md)
+13. [The Traversal · Keep the point attached to its projection](bridge/traversal.md)
+14. [Ashen Bridge · Every frame changed, yet the visibility survived](bridge/stone.md)
+15. [Generative Closure Laboratory · Teach the launch, measure the landing](bridge/launch.md)
+16. [Light through a moving window · When a shared cut disappears](bridge/shared-cut.md)
+17. [LUMEN · Which drops have to fall again?](bridge/lumen.md)
+18. [Choosing an engine · What has to travel with a shot?](bridge/engine-map.md)
+19. [The Note · Revise a sentence without rebuilding the film](bridge/one-line.md)
+20. [Before choosing software, give it one difficult shot](bridge/tool-tests.md)
 
 ## The bear · How does an animal carry its weight?
 
