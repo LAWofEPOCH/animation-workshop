@@ -28,3 +28,7 @@ In the full moving shot, render one sample per pixel at 640 by 360, frames 90 to
 The peak fell while the median rose. The change spread over several frames. In the second strip the sky and underwater field share the image as the boundary moves up through the amber. The numbers describe this camera move, not a universal smoothness target.
 
 The dome skips anything between the eye and its shell. A large radius can clip a nearby bubble. This approximation also omits the housing material and wet film. Next halve the radius at identical speed and check how many frames still show both environments. Keep a small object close to the lens as a clipping witness.
+
+---
+
+**[Continue the inquiry](https://github.com/LAWofEPOCH/animation-workshop/discussions/6)** · [Original edition](https://github.com/LAWofEPOCH/animation-workshop/blob/dd854925ed07affe012e824eecc13f7b1fe48483/bridge/waterline.md) · [Start your own discussion](https://github.com/LAWofEPOCH/animation-workshop/discussions/new/choose)
