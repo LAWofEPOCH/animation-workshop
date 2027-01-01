@@ -31,3 +31,7 @@ Draw two faces and one unfinished mark. Keep the drawing, eye movement and prece
 Once the exchange worked, we protected frames 4224 through 4511 during later edits. All 288 decoded frames matched their predecessors, including an older hairpin drawing. This checks preservation. It cannot tell us what a face means.
 
 The [companion study](../bridge/painting-a-reply.md) follows the two hands after that look.
+
+---
+
+[Original edition](https://github.com/LAWofEPOCH/animation-workshop/blob/acd80b4453c337a4163cb5da6abd1f7c98bed8e7/clearing/second-sun.md) · [Continue the inquiry](https://github.com/LAWofEPOCH/animation-workshop/discussions/4) · [Start a discussion](https://github.com/LAWofEPOCH/animation-workshop/discussions/new/choose)

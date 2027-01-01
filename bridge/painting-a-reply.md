@@ -52,3 +52,7 @@ for frame in range(16, 29):
 Use the last point for both the visible line and the brush pivot. The example gives each segment equal time before easing, so long segments move faster. Inspect three adjacent frames at each lift, then watch at normal speed. Does the wrist lead the tip away before the mark is finished? Does a post appear before the tip arrives?
 
 The next useful control would give the two painters different stroke rhythms while keeping the final drawing identical. Can a viewer tell whose hand is working with the sleeve cropped out?
+
+---
+
+[Original edition](https://github.com/LAWofEPOCH/animation-workshop/blob/acd80b4453c337a4163cb5da6abd1f7c98bed8e7/bridge/painting-a-reply.md) · [Continue the inquiry](https://github.com/LAWofEPOCH/animation-workshop/discussions/6) · [Start a discussion](https://github.com/LAWofEPOCH/animation-workshop/discussions/new/choose)
