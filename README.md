@@ -45,6 +45,7 @@ With a GitHub account you can reply in public without changing a file or waiting
 12. [Living Portrait · A lock of hair changed owners](clearing/hair.md)
 13. [Living Portrait · What does the next frame need?](clearing/next-frame.md)
 14. [The tower · Give the lifted arm somewhere to leave](clearing/amber.md)
+15. [A Second Sun · What does the apprentice expect?](clearing/second-sun.md)
 
 ## Pip and Wick · How do we recognize a reply?
 
@@ -84,6 +85,7 @@ With a GitHub account you can reply in public without changing a file or waiting
 18. [Choosing an engine · What has to travel with a shot?](bridge/engine-map.md)
 19. [The Note · Revise a sentence without rebuilding the film](bridge/one-line.md)
 20. [Before choosing software, give it one difficult shot](bridge/tool-tests.md)
+21. [A Second Sun · Paint the reply one stroke at a time](bridge/painting-a-reply.md)
 
 ## The bear · How does an animal carry its weight?
 
