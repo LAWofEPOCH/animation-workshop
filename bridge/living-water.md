@@ -7,3 +7,7 @@ In a 160 × 530 central crop from 70 to 78 seconds, mean single-frame excursion 
 **Follow the water uphill.** A strip ending against the backdrop read as a straight dam. Extend and narrow it through two bends, lower a saddle, clear the trees across the channel and use haze to soften the far bend. Hide the end behind land.
 
 **At the window.** Move the falls in layers with different phases, foam and spray. Give the boats a short drift in the painting's coordinates before the lens move. Concentrate intermittent glints near the sun path. Freeze the lens to check that the boats move, then freeze the water to check that the camera carries them consistently.
+
+---
+
+[Original edition](https://github.com/LAWofEPOCH/animation-workshop/blob/1166297da63f36b60b6224814ac789344097186f/bridge/living-water.md) · [Continue the inquiry](https://github.com/LAWofEPOCH/animation-workshop/discussions/6) · [Start a discussion](https://github.com/LAWofEPOCH/animation-workshop/discussions/new/choose)

@@ -9,3 +9,7 @@ We removed displacement and flecks, kept stationary texture at strength 0.012 an
 The lighthouse had another failure. Repeated translucent disks accumulated too much light. Budget each ring against the transmission left by the previous one. For the blocky mill blur, filter neighboring samples with a five-tap binomial kernel on each axis.
 
 **Next check.** Compare the same landing with grain alone, displacement alone and both disabled. Keep projection and contact fixed. A 4K container alone says little about the finest detail in each layer.
+
+---
+
+[Original edition](https://github.com/LAWofEPOCH/animation-workshop/blob/1166297da63f36b60b6224814ac789344097186f/shore/uhd.md) · [Continue the inquiry](https://github.com/LAWofEPOCH/animation-workshop/discussions/5) · [Start a discussion](https://github.com/LAWofEPOCH/animation-workshop/discussions/new/choose)

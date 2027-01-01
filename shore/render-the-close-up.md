@@ -44,3 +44,7 @@ The box measures texture in one flat patch. It cannot measure a moving edge or t
 Keep the new render fixed. In a second performance, lower the gaze by 0.20 radians relative to the first at 713. Hold to 735, then lift to 0.17 radians above the first by 741. Ease back to the original by 794. The horizontal adjustment reaches eight degrees toward screen left at 714. The claw, feet, blink and flash cues remain the same.
 
 Play both versions without sound. Ask a viewer what Pip checked before Wick lit up. If the answer depends on explaining the eye movement, adjust the hold first. Then repeat with a small camera turn and check whether both toes still meet the hand.
+
+---
+
+[Original edition](https://github.com/LAWofEPOCH/animation-workshop/blob/1166297da63f36b60b6224814ac789344097186f/shore/render-the-close-up.md) · [Continue the inquiry](https://github.com/LAWofEPOCH/animation-workshop/discussions/5) · [Start a discussion](https://github.com/LAWofEPOCH/animation-workshop/discussions/new/choose)

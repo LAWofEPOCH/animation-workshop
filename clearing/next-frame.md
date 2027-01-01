@@ -17,3 +17,7 @@ The combined footprint overlaps. Adding the four counts would bill for more fram
 **Reproduce the reasoning.** Render the original and each direction from a clean state. Hash every frame before encoding. Compare the changed-index sets and separately compare the two rebuild routes. Across the five pairs all 600 native RGB comparisons, 600 enlarged comparisons and five encoded file comparisons matched.
 
 Both routes shared code. They could reproduce the same visible mistake. The [hair study](hair.md) is a good reason to keep a separate viewing test.
+
+---
+
+[Original edition](https://github.com/LAWofEPOCH/animation-workshop/blob/1166297da63f36b60b6224814ac789344097186f/clearing/next-frame.md) · [Continue the inquiry](https://github.com/LAWofEPOCH/animation-workshop/discussions/4) · [Start a discussion](https://github.com/LAWofEPOCH/animation-workshop/discussions/new/choose)

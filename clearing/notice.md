@@ -11,3 +11,7 @@ The speed peaks 40% of the way through time. By then the head has covered 45.568
 **Try it.** Hold the endpoints and duration fixed while changing the curve. Then change duration alone. Compare at speed before scrubbing. Notice was the choice for this performance. These timings are artistic choices. The eyes were fixed in the sculpture, so this comparison cannot establish gaze coordination.
 
 We kept the timing when we retired the sculpted likeness. The next test was whether [the original face could carry the motion](profile.md). See also [how we separated the room](../bridge/hold-the-room.md).
+
+---
+
+[Original edition](https://github.com/LAWofEPOCH/animation-workshop/blob/1166297da63f36b60b6224814ac789344097186f/clearing/notice.md) · [Continue the inquiry](https://github.com/LAWofEPOCH/animation-workshop/discussions/4) · [Start a discussion](https://github.com/LAWofEPOCH/animation-workshop/discussions/new/choose)

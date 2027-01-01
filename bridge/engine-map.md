@@ -17,3 +17,7 @@ Start with a result another person can verify. Our workshop has several speciali
 **A release test.** Give each kit an isolated environment, dependency versions, licenses, a small original scene, source, a preview command and a verification command. State units, frame origin, exposure times, color space and alpha convention. List the inputs a user can replace. Show one change that must invalidate prior work and one that should survive.
 
 Run from an empty folder on a second machine, offline after setup. Keep exact hashes for deterministic controls and tolerances for GPU comparisons. Include one known failure and its diagnostic. A clean install that can only replay a movie has yet to establish editability.
+
+---
+
+[Original edition](https://github.com/LAWofEPOCH/animation-workshop/blob/1166297da63f36b60b6224814ac789344097186f/bridge/engine-map.md) · [Continue the inquiry](https://github.com/LAWofEPOCH/animation-workshop/discussions/6) · [Start a discussion](https://github.com/LAWofEPOCH/animation-workshop/discussions/new/choose)

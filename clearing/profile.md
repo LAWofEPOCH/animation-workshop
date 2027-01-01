@@ -9,3 +9,7 @@ We used seven views. In the three surrounding profile we measured 18 correspondi
 **Check the evidence.** On frames 56–67, rows 214–281, record the rightmost opaque pixel per row. The peak absolute second difference fell from 8 to 6 source pixels per frame squared. This tracks the outline, which can change anatomical owner. In a separate decoded crop the mean absolute luminance step fell from 18.59 to 14.11 at frame 61 and 19.11 to 12.35 at 65. Frames 63 and 64 got worse.
 
 Inspect every intermediate view with the shutter disabled, then restore exposure and watch at speed. A lower peak alone cannot tell you whether a nostril slipped or detail was lost. [The finishing pass](hair.md) used different clocks for different regions.
+
+---
+
+[Original edition](https://github.com/LAWofEPOCH/animation-workshop/blob/1166297da63f36b60b6224814ac789344097186f/clearing/profile.md) · [Continue the inquiry](https://github.com/LAWofEPOCH/animation-workshop/discussions/4) · [Start a discussion](https://github.com/LAWofEPOCH/animation-workshop/discussions/new/choose)

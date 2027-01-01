@@ -9,3 +9,7 @@ Supply a raster target. Estimate the initial launch for a specified trajectory, 
 **Account for the rest.** Eight films used 8,271 distinct trainable values. At four bytes each that is 33,084 bytes. The archive with headers occupied 42,202 bytes. Fonts, target rasters, shaders, normalization, integration, layouts and the runtime supply much of what the viewer sees. A 337-parameter controller could preview new lettering in a browser. It did not contain the film renderer.
 
 Compare every exposure against the baseline. A promising sampling result reversed when we expanded beyond sparsely sampled frames. [A companion test](shared-cut.md) asks when an exact calculation wins.
+
+---
+
+[Original edition](https://github.com/LAWofEPOCH/animation-workshop/blob/1166297da63f36b60b6224814ac789344097186f/bridge/launch.md) · [Continue the inquiry](https://github.com/LAWofEPOCH/animation-workshop/discussions/6) · [Start a discussion](https://github.com/LAWofEPOCH/animation-workshop/discussions/new/choose)

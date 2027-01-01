@@ -7,3 +7,7 @@ Keep a stable identifier for each point. Generate the waveform and its highlight
 **Run the explanation twice.** First mute the voice and follow one point through the camera move. Then hide the labels and listen for the instant the voice names the change. The voice script and the motion clock were separate. Editing a sentence alone left the old demonstration time in place.
 
 Next export a cue sheet with spoken onset, visible onset and the first frame the mark is readable. A diagram can illustrate a proposed relationship. The smoothness of the animation cannot establish that relationship empirically.
+
+---
+
+[Original edition](https://github.com/LAWofEPOCH/animation-workshop/blob/1166297da63f36b60b6224814ac789344097186f/bridge/traversal.md) · [Continue the inquiry](https://github.com/LAWofEPOCH/animation-workshop/discussions/6) · [Start a discussion](https://github.com/LAWofEPOCH/animation-workshop/discussions/new/choose)

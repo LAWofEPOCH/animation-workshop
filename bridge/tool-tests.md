@@ -9,3 +9,7 @@ Our early studies answered different questions. Treating all of them as a single
 - **Throughline and The Continuous Gradient.** A 108-second nine-chapter loop and a long timed animatic exposed different weaknesses. An acceptable loop can wear out its welcome during narration. Count repeat appearances and listen to one uninterrupted stretch before extending the cut.
 
 For the next comparison hold the action, duration, crop and playback rate fixed. Record source preparation, rendering and human revision time separately. These were exploratory productions with different targets. They provide no controlled ranking of engines.
+
+---
+
+[Original edition](https://github.com/LAWofEPOCH/animation-workshop/blob/1166297da63f36b60b6224814ac789344097186f/bridge/tool-tests.md) · [Continue the inquiry](https://github.com/LAWofEPOCH/animation-workshop/discussions/6) · [Start a discussion](https://github.com/LAWofEPOCH/animation-workshop/discussions/new/choose)

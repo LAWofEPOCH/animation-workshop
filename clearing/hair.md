@@ -14,3 +14,7 @@ Compare two sheets. One uses consecutive source frames to expose jumps. The othe
 These are zero-based source crops. Motion, blur and timing all affect the numbers. Fine hair and the eye still softened during exchange. Check [profile](profile.md) without exposure averaging as a control.
 
 The 7,488-frame delivery decoded end to end. The audio stream hash held. Encoded picture changes were confined to frames 6915–6979, including compression neighbors. Check the final movie separately from the source plates.
+
+---
+
+[Original edition](https://github.com/LAWofEPOCH/animation-workshop/blob/1166297da63f36b60b6224814ac789344097186f/clearing/hair.md) · [Continue the inquiry](https://github.com/LAWofEPOCH/animation-workshop/discussions/4) · [Start a discussion](https://github.com/LAWofEPOCH/animation-workshop/discussions/new/choose)
