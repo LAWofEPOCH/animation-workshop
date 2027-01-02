@@ -86,6 +86,7 @@ With a GitHub account you can reply in public without changing a file or waiting
 19. [The Note · Revise a sentence without rebuilding the film](bridge/one-line.md)
 20. [Before choosing software, give it one difficult shot](bridge/tool-tests.md)
 21. [A Second Sun · Paint the reply one stroke at a time](bridge/painting-a-reply.md)
+22. [From proximity to contact · A rest and a pour](bridge/contact-and-release.md)
 
 ## The bear · How does an animal carry its weight?
 
