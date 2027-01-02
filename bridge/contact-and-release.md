@@ -63,3 +63,7 @@ print("Old offset misses by", round(dist(old, live), 2), "mm")
 These are constructed examples. In production, read back points from the final meshes for the independent check. Comparing an anchor with a second copy of its own formula cannot detect a displaced mesh.
 
 The underlying workshop tests are [six feet on a moving leaf](landing-on-a-curve.md) and [Wick on Pip’s claw](../shore/two-feet.md). Next try rotating a bottle about its handle while translating the hand. Does the first segment stay attached while the last drop keeps falling?
+
+---
+
+[Original edition](https://github.com/LAWofEPOCH/animation-workshop/blob/341ce0c637c603da543d58232eff66160134760e/bridge/contact-and-release.md) · [Continue the inquiry](https://github.com/LAWofEPOCH/animation-workshop/discussions/6) · [Start a discussion](https://github.com/LAWofEPOCH/animation-workshop/discussions/new/choose)
